@@ -1,0 +1,8 @@
+name=PIDController
+author=Gareth Walker
+description= A basic PID controll simulation app
+bundleID=com.garethwalker.pidcontroller
+version=1.0.0
+buildNumber=1
+pdxversion=30000
+buildtime=816836921
